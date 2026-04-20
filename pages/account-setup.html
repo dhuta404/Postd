@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Set-up</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+    <script type="module" src="/app/JS/profileUpload.js" defer></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main Navigation">
+      <div aria-label="Postd Logomark" class="logo"><a href="/pages/index.html">Postd</a></div>
+      <div class="toggle"></div>
+    </nav>
+</header>
+
+<main>
+    <form class="setup-container" id="setupForm">
+        <section class="group-one setup-card" id="one">
+            <div class="form-control setup-bg" id="profileForm">
+                    <div>
+                        <h2>Welcome to Postd!</h2>
+                        <p class="subheader-02">Let's finish getting your account set up</p>
+                    </div>
+                    <label class="accountSetup-label">Create a Username</label></br>
+                    <p class="small-text">Usernames must be fewer than 15 characters</p></br>
+                    <input type="text" id="username" maxlength="15" required="required"></br>
+            </div>
+            <div class="form-control">
+            </div>
+        </section>
+        <section class="group-two setup-card" id="two">
+            <div class="form-control setup-bg">
+                <div>
+                    <h2>Almost There!</h2>
+                    <p class="subheader-02">Let's put a face with a name</p>
+                </div>
+                <label class="accountSetup-label">Upload a Profile Picture</label></br>
+                <p class="small-text">Maximum upload size is...</p></br>
+                <img id="profileImage" src="/app/Images/placeholder_user.jpg" alt="profile image"></br>
+                <input id="imageUpload" type="file" accept="image/*"></br>
+            </div>
+        </section>
+        <section class="group-three setup-card" id="three">
+            <div class="form-control setup-bg">
+                <div>
+                    <h2>Tell us about yourself</h2>
+                    <p class="subheader-02">Click submit when you're done!</p>
+                </div>
+                <label class="accountSetup-label" for="bio">Write your bio below:</label></br>
+                <p class="small-text">Maximum 160 characters</p></br>
+                <textarea id="bio" rows="4" maxlength="160" required="required" placeholder="Tell us a little about yourself!"></textarea></br>
+                <label class="accountSetup-label" for="pronouns">Prefered Pronouns</label></br>
+                <input type="text" id="pronouns" placeholder="e.g. she/her"></br>
+            </div>
+        </section>
+
+        <section class="group-four setup-card" id="four">
+            <div class="setup-bg">
+                <div class="summary-section">
+                    <p>Username:</p>
+                    <p id="username-val"></p>
+                    <button type="button" class="edit-btn" id="username-edit"><span class="material-icons-outlined">edit</span></button>
+                </div>
+                <div class="summary-section">
+                    <p>Profile Photo:</p>
+                    <p id="photo-val"></p>
+                    <button type="button" class="edit-btn" id="photo-edit"><span class="material-icons-outlined">edit</span></button>
+                </div>
+                <div class="summary-section">
+                    <p>Short Bio:</p>
+                    <p id="bio-val"></p>
+                    <button type="button" class="edit-btn" id="bio-edit"><span class="material-icons-outlined">edit</span></button>
+                </div>
+                <div class="summary-section">
+                    <p>Prefered Pronouns:</p>
+                    <p id="pronoun-val"></p>
+                    <button type="button" class="edit-btn" id="pronoun-edit"><span class="material-icons-outlined">edit</span></button>
+                </div>
+            </div>
+        </section>
+        <!-- button container -->
+        <span id="stepInfo"></span>
+        <div class="btn-container">
+            <div>
+                <button type="button"><span class="material-icons-outlined" id="navLeft">arrow_back_ios</span></button>
+                <button type="button"><span class="material-icons-outlined"id="navRight">arrow_forward_ios</span></button>
+            </div>
+            <button type="submit">Save Profile</button>
+        </div>
+    </form>
+</main>
+<footer aria-label="Main Footer">
+    <p class=".small-text">© 2026 Postd</p>
+<ul class="footer-links">
+    <li><a href="/pages/account_external.html">Account</a></li>
+    <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+    <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+     <li><a href="/pages/message_inbox.html">Messages</a></li>
+</ul>
+<p class=".small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,400,0,0&icon_names=account_circle" />
+</head>
+<body>
+    <header>
+        <nav aria-label="Main Navigation">
+            <div aria-label="Postd Logomark" class="logo"><a href="#">Postd</a></div>
+            <ul>
+                <li><a href="/pages/bulletinboard.html" class="nav-links">Bulletin Board</a></li>
+                <li><a href="/pages/message_drafter.html"class="nav-links">Message Drafter</a></li>
+                <li><a href="/pages/message_inbox.html"class="nav-links">Messages</a></li>
+                <li><a class="dropdown-button" onclick="toggleMenu()"><span class="material-icons-outlined">account_circle</span></a></li>
+                <li><div class="toggle"></div></li>
+        </ul> 
+        <div aria-label="Account Sub-Navigation" class="sub-menu-wrap" id="subMenu">
+                    <div class="sub-menu">
+                    <a href="/pages/account_external.html" class="sub-menu-link">Profile</a>
+                    <a href="/pages/account_internal.html" class="sub-menu-link">Settings</a>
+                    <a href="#" class="sub-menu-link">Help</a>
+                    <a href="#" class="sub-menu-link logout-btn">Logout</a>
+                    </div>
+                </div>
+        </div>
+        </nav>
+    </header>
+    <section aria-label="User Account Information" class="account-ext-header">
+        <!-- this section must be updated with React to load users profile image, name, pronouns, and bio -->
+
+        <div id="profile-container">
+   <img id="profileImage" src="/app/Images/placeholder_user.jpg" alt="Profile image" />
+    <form>
+        <input id="image" type="file" name="profile_photo" placeholder="Photo" required="" capture> 
+    </form>
+        </div>
+
+        <h4 id="username">Jane Doe</h4>
+        <a href="#" id="user-pronouns">she/her</a>
+        <p id="user-bio">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Asperiores, error ad. Ipsa eos consequatur recusandae. Reprehenderit deserunt dolor veritatis. A enim voluptates et consectetur aliquid vel sunt vero dolorem repellendus.</p>
+    </section>
+    <section aria-label="User Saved Posts">
+        <h4>Activity</h4>
+        <hr>
+        <div class="activity-cards"></div>
+    </section>
+    <footer aria-label="Main Footer">
+    <p class=".small-text">© 2026 Postd</p>
+    <ul class="footer-links">
+    <li><a href="/pages/account_external.html">Account</a></li>
+    <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+    <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+     <li><a href="/pages/message_inbox.html">Messages</a></li>
+    </ul>
+    <p class=".small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+</footer>
+
+<script src="/app/JS/updateName.js" type="module" defer></script>
+<script src="/app/JS/profileUpload.js" type="module" defer></script>
+</body>
+</html>

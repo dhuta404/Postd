@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postd</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+    <script src="/app/JS/firebase.js" type="module" defer></script>
+    <script src="/app/JS/signup.js" type="module" defer></script>
+</head>
+<body>
+  
+<header>
+    <nav aria-label="Main Navigation">
+        <div aria-label="Postd Logomark" class="logo"><a href="#">Postd</a></div>
+        <ul>
+            <li><a href="/pages/bulletinboard.html" class="nav-links">Bulletin Board</a></li>
+            <li><a href="/pages/message_drafter.html"class="nav-links">Message Drafter</a></li>
+            <li><a href="/pages/message_inbox.html"class="nav-links">Messages</a></li>
+            <li><a class="dropdown-button" onclick="toggleMenu()"><span class="material-icons-outlined">account_circle</span></a></li>
+            <li><div class="toggle"></div></li>
+       </ul> 
+       <div aria-label="Account Sub-Navigation" class="sub-menu-wrap" id="subMenu">
+                <div class="sub-menu">
+                <a href="/pages/account_external.html" class="sub-menu-link">Profile</a>
+                <a href="/pages/account_internal.html" class="sub-menu-link">Settings</a>
+                <a href="#" class="sub-menu-link">Help</a>
+                <a href="#" class="sub-menu-link">Logout</a>
+                </div>
+        </div>
+        </nav>
+    </header>
+
+  <!-- MAIN -->
+  <main class="index-main">
+
+    <!-- LEFT -->
+    <div class="hero-panel">
+      <div class="postCard-content">
+        <div id="index-stamp"><img src="/app/Images/stamp-02.png"></div>
+        <p class="hero-eyebrow">Trinity's Digital Snail Mail App </p>
+        <h1 class="hero-title">You’ve Got Mail!</h1>
+        <p class="hero-body"><b>Postd</b> is Trinity's only digital pen-pal app. Create custom personalized postcards, exchange letters, and make friends across campus.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="form-panel">
+      <h2>Sign up</h2>
+      <p class="form-sub">or create your account or <a class="form-sub" href="/pages/sign-in.html">sign in</a></p>
+
+      <div class="field">
+        <label for="name">Your Name</label>
+        <div class="input-wrap">
+          <input type="text" id="name" placeholder="Placeholder" autocomplete="name" required/>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <div class="input-wrap has-icon">
+          <span class="icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </span>
+          <input type="email" id="email" placeholder="Placeholder" autocomplete="email" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="input-wrap has-icon">
+          <span class="icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </span>
+          <input type="password" id="password" placeholder="Placeholder" autocomplete="new-password" />
+          <button class="eye-btn" type="button" onclick="togglePassword()" aria-label="Toggle password visibility">
+            <svg id="eyeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- add checkbox red mode where you need to check it -->
+      <div class="checkbox-row">
+        <input type="checkbox" id="terms">
+        <label for="terms">I agree to <a class="small-text" href="/pages/condit_privacy.html">Postd's Conditions of Use and Privacy Notice</a></label>
+      </div>
+
+      <button id="signupBtn" class="btn-primary" type="button">Create Account</button>
+      <button id="signinBtn" class="btn-secondary" type="button">Login with Trinity Email</button>
+    </div>
+
+  </main>
+<footer>
+  <p class="small-text">© 2026 Postd</p>
+  <ul class="footer-links">
+      <li><a href="/pages/account_external.html">Account</a></li>
+      <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+      <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+      <li><a href="/pages/message_inbox.html">Messages</a></li>
+  </ul>
+  <p class="small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+</footer>
+</body>
+</html>

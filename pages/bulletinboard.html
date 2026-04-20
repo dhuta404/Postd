@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulletin Board</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+    <script type="module" src="/app/JS/postit.js" defer></script> 
+</head>
+<body>
+<header>
+    <nav aria-label="Main Navigation">
+        <div aria-label="Postd Logomark" class="logo"><a href="#">Postd</a></div>
+        <ul>
+            <li><a href="/pages/bulletinboard.html" class="nav-links">Bulletin Board</a></li>
+            <li><a href="/pages/message_drafter.html"class="nav-links">Message Drafter</a></li>
+            <li><a href="/pages/message_inbox.html"class="nav-links">Messages</a></li>
+            <li><a class="dropdown-button" onclick="toggleMenu()"><span class="material-icons-outlined">account_circle</span></a></li>
+            <li><div class="toggle"></div></li>
+       </ul> 
+       <div aria-label="Account Sub-Navigation" class="sub-menu-wrap" id="subMenu">
+                <div class="sub-menu">
+                <a href="/pages/account_external.html" class="sub-menu-link">Profile</a>
+                <a href="/pages/account_internal.html" class="sub-menu-link">Settings</a>
+                <a href="#" class="sub-menu-link">Help</a>
+                <a href="#" class="sub-menu-link logout-btn">Logout</a>
+                </div>
+        </div>
+        </nav>
+    </header>
+    <section aria-label="Bulletin Board">
+    <h2>Bulletin Board</h2>
+        <div class="bulletin-hero">
+            <!-- Form where user populates title and content!! -->
+                <div class="blue" id="postForm" style="display: none;">
+                    <input id="postTitle" placeholder="Title" maxlength="200" required/>
+                    <p class="xt-small-text">Max Characters: 200</p>
+                    <textarea id="postContent" placeholder="Write something..." maxlength="1000"></textarea>
+                    <p class="xt-small-text">Max Characters: 1000</p>
+                    <button class="btn-secondary" id="postSubmit">Post It</button>
+                    <div class="like-save">
+                        <button id="likePost"><span class="material-icons-outlined">favorite_border</span></button>
+                        <button id="savePost"><span class="material-icons-outlined">bookmark_border</span></button>  
+                    </div>
+                </div> 
+        <div class="postItContainer" id="board">
+
+        </div>
+
+        </div>
+            <div class="addMsg">
+                <button class="circle-btn" id="addPostBtn" title="Add element">+</button>
+            </div>
+        </div>
+    </section>
+
+    <footer aria-label="Main Footer">
+        <p class=".small-text">© 2026 Postd</p>
+        <ul class="footer-links">
+            <li><a href="/pages/account_external.html">Account</a></li>
+            <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+            <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+            <li><a href="/pages/message_inbox.html">Messages</a></li>
+        </ul>
+        <p class=".small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+    </footer>
+</body>
+
+</html>

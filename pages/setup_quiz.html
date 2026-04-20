@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postd Quiz</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <link rel="stylesheet" href="/app/CSS/questionare_styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+    <script src="/app/JS/quiz.js" type="module"></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main Navigation">
+      <div aria-label="Postd Logomark" class="logo"><a href="/pages/index.html">Postd</a></div>
+      <div class="toggle"></div>
+    </nav>
+</header>
+  <!-- MAIN -->
+  <main aria-label="Postd Setup Quiz" class="quiz-main">
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressFill" style="width: 16.67%"></div>
+    </div>
+    <div class="quiz-viewport" id="quizViewport">
+      <!-- called in by quiz.js -->
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+<footer aria-label="Main Footer">
+    <p class=".small-text">© 2026 Postd</p>
+<ul class="footer-links">
+    <li><a href="/pages/account_external.html">Account</a></li>
+    <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+    <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+     <li><a href="/pages/message_inbox.html">Messages</a></li>
+</ul>
+<p class=".small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+</footer>
+
+</body>
+</html>
+    

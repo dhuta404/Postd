@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="/app/CSS/globals.css">
+    <link rel="stylesheet" href="/app/CSS/pages-styles.css">
+    <script type="module" src="/app/JS/script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Main Navigation">
+        <div aria-label="Postd Logomark" class="logo"><a href="#">Postd</a></div>
+        <ul>
+            <li><a href="/pages/bulletinboard.html" class="nav-links">Bulletin Board</a></li>
+            <li><a href="/pages/message_drafter.html"class="nav-links">Message Drafter</a></li>
+            <li><a href="/pages/message_inbox.html"class="nav-links">Messages</a></li>
+            <li><a class="dropdown-button" onclick="toggleMenu()"><span class="material-icons-outlined">account_circle</span></a></li>
+            <li><div class="toggle"></div></li>
+       </ul> 
+       <div aria-label="Account Sub-Navigation" class="sub-menu-wrap" id="subMenu">
+                <div class="sub-menu">
+                <a href="/pages/account_external.html" class="sub-menu-link">Profile</a>
+                <a href="/pages/account_internal.html" class="sub-menu-link">Settings</a>
+                <a href="#" class="sub-menu-link">Help</a>
+                <a href="#" class="sub-menu-link logout-btn">Logout</a>
+                </div>
+        </div>
+        </nav>
+    </header>
+    <section class="tab">
+        <div class="tab-button">
+            <button  class="tab-link" data-tab-target="#tab-general"><span class="material-icons-outlined">settings</span>General</button>
+            <button class="tab-link" data-tab-target="#tab-notif"><span class="material-icons-outlined">notifications</span>Notification</button>
+            <button  class="tab-link" data-tab-target="#tab-password"><span class="material-icons-outlined">password</span>Password</button>
+        </div>
+        <div class="tab-content">
+
+            <div aria-label="Account General Settings"id="tab-general" data-tab-content class="active">
+            <div class="tab-nav">
+            <h4>My Account</h4>
+            <span><a href="#">Profile</a> <span>&#62;</span> <a href="#">General</a></span>
+            <hr>
+            </div>
+            <div class="user-info">
+                <div id="profile-container">
+                    <img id="profileImage" src="/app/Images/placeholder_user.jpg" alt="Profile image" />
+                        <form>
+                            <input id="image" type="file" name="profile_photo" placeholder="Photo" required="" capture> 
+                        </form>
+                </div>
+            <!-- Automatically updated to users name -->
+            <h5 id="username">Jane Doe</h5> 
+            </div>
+            <form class="account-form">
+                <div>
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" name="fname" value="Jane" disabled>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" value="youremail@tcd.ie" disabled>
+                </div>
+                
+            </form>
+            </div>
+            <div  aria-label="Account Notification Settings" id="tab-notif" data-tab-content>
+            <div class="tab-nav">
+            <h4>My Account</h4>
+                <span><a href="#">Profile</a><span>&#62;</span><a href="#">Notifications</a></span>
+            </div>
+            <hr>
+
+            <div>
+                <h5>Postd Notifications</h5>
+            </div>
+            <p class="subheader-02">I agree to notifications from Postd form:</p>
+            <form class="checkbox-form">
+                <div>
+                    <input class="checkbox" type="checkbox" id="emailnotif" name="email01">
+                    <label for="emailnotif">Email Notifications</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="option02" name="option02">
+                    <label for="option02">Push Notifications for Inbox</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="option03" name="option03">
+                    <label for="option03">Push Notifications for Like, Pins, and Comments</label>
+                </div>
+
+            </form>
+            </div>
+            <div aria-label="Account Password Settings" id="tab-password"data-tab-content>
+            <div class="tab-nav">
+            <h4>My Account</h4>
+            <span><a href="#">Profile</a><span>&#62;</span><a href="#">Password</a></span>
+            <hr>
+            </div>
+                <div class="tab-header">
+                    <h5>Change Password</h5>
+                </div>
+                <form class="account-form">
+                <div>
+                    <label for="current-pwd">Current Password:</label>
+                    <input type="password" id="current-pwd" name="current-pwd" required>
+                </div>
+                <div>
+                    <label for="new-pwd">New Password:</label>
+                    <input type="password" id="new-pwd" name="new-pwd" required>
+                </div>
+                    <button class="btn-primary" type="submit" value="Submit">Submit</button>
+                </form>
+            </div>
+
+        </div>
+        </section>
+
+    <footer aria-label="Main Footer">
+    <p class=".small-text">© 2026 Postd</p>
+<ul class="footer-links">
+    <li><a href="/pages/account_external.html">Account</a></li>
+    <li><a href="/pages/bulletinboard.html">Bulletin Board</a></li>
+    <li><a href="/pages/message_drafter.html">Message Drafter</a></li>
+     <li><a href="/pages/message_inbox.html">Messages</a></li>
+</ul>
+<p class=".small-text">Created for academic purposes as part of the MSc Interactive Digital Media at Trinity College Dublin</p>
+</footer>
+<script src="/app/JS/updateName.js" type="module" defer></script>
+<script src="/app/JS/profileUpload.js" type="module" defer></script>
+</body>
+</html>
